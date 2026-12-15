@@ -96,7 +96,7 @@ function SudokuBoard() {
                     row.map((cell, colIndex) => {
                         const classes = [
                             rowIndex > 0 && rowIndex % 3 ===  0 ? "border-top-thick" : "",
-                            colIndex > 0 && colIndex % 3 === 0 ? "border-leeft-thick" : "",
+                            colIndex > 0 && colIndex % 3 === 0 ? "border-left-thick" : "",
                         ]
                             .filter(Boolean)
                             .join(" ");
